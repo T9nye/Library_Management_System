@@ -10,44 +10,20 @@ private:
 	string Isbn;
 	bool Available;
 public:
-	Book(string t, string a, string i)
-	{
-		Title = t;
-		Author = a;
-		Isbn = i;
-		Available = true;
-	}
+	Book(string t, string a, string i);
 
-	string getTitle() const
-	{
-		return Title;
-	}
+	string getTitle() const;
 
-	string getAuthor() const
-	{
-		return Author;
-	}
 
-	string getIsbn() const
-	{
-		return Isbn;
-	}
-
-	bool getAvailability() const
-	{
-		return Available;
-	}
+	string getAuthor() const;
 	
-	void setAvailability(bool status)
-	{
-		Available = status;
-	}
-	void display() const
-	{
-		cout << "Title: " << Title << endl;
-		cout << "Author: " << Author << endl;
-		cout << "ISBN: " << Isbn << endl;
-		cout << "Available: " << (Available ? "Yes" : "No") << endl;
-	}
+	string getIsbn() const;
+	
+	bool getAvailability() const;
+	
+	void setAvailability(bool status);
+	
+	void display() const;
+	
 };
 
