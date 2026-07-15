@@ -20,4 +20,3 @@ public:
 	void saveToFile(string filename) const;
 	void loadFromFile(string filename);
 };
-
